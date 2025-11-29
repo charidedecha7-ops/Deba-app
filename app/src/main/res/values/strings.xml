@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deba Loko</string>
+    
+    <!-- Navigation -->
+    <string name="news">Oduu</string>
+    <string name="directory">Galmee Hawaasaa</string>
+    <string name="services">Tajaajila Uummata</string>
+    <string name="events">Taateewwan</string>
+    <string name="more">Dabalataa</string>
+    
+    <!-- News & Announcements -->
+    <string name="news_title">Oduu fi Beeksisa Naannoo</string>
+    <string name="latest_news">Oduu Haaraa</string>
+    <string name="announcements">Beeksisa</string>
+    <string name="woreda_updates">Odeeffannoo Aanaa</string>
+    
+    <!-- Community Directory -->
+    <string name="directory_title">Galmee Hawaasaa</string>
+    <string name="schools">Mana Barumsaa</string>
+    <string name="health_centers">Buufata Fayyaa</string>
+    <string name="government_offices">Waajjira Mootummaa</string>
+    <string name="businesses">Daldala</string>
+    <string name="contact_info">Odeeffannoo Quunnamtii</string>
+    <string name="phone">Bilbila</string>
+    <string name="address">Teessoo</string>
+    
+    <!-- Service Requests -->
+    <string name="service_request_title">Gaaffii Tajaajilaa Dhiyeessuu</string>
+    <string name="request_type">Gosa Gaaffii</string>
+    <string name="water_supply">Dhiyeessii Bishaanii</string>
+    <string name="road_damage">Miidhaa Daandii</string>
+    <string name="health_emergency">Yeroo Hatattamaa Fayyaa</string>
+    <string name="other_request">Kan Biraa</string>
+    <string name="description">Ibsa Bal\'aa</string>
+    <string name="location">Bakka</string>
+    <string name="submit">Ergi</string>
+    <string name="request_submitted">Gaaffiin kee ergameera</string>
+    <string name="request_pending">Eegaa jira</string>
+    <string name="request_in_progress">Hojii irra jira</string>
+    <string name="request_resolved">Furmaata argateera</string>
+    
+    <!-- Events Calendar -->
+    <string name="events_title">Kalandara Gochaalee</string>
+    <string name="market_days">Guyyoota Gabaa</string>
+    <string name="cultural_events">Taateewwan Aadaa</string>
+    <string name="community_meetings">Walgahii Hawaasaa</string>
+    <string name="educational_events">Taateewwan Barnootaa</string>
+    <string name="event_date">Guyyaa Taatee</string>
+    <string name="event_location">Bakka Taatee</string>
+    
+    <!-- Cultural & Educational Resources -->
+    <string name="cultural_resources">Qabeenya Aadaa</string>
+    <string name="educational_resources">Qabeenya Barnootaa</string>
+    <string name="gujii_culture">Aadaa Gujii</string>
+    <string name="local_traditions">Aadaa Naannoo</string>
+    <string name="history">Seenaa</string>
+    <string name="language">Afaan</string>
+    
+    <!-- Feedback & Suggestions -->
+    <string name="feedback_title">Yaada fi Gorsa Dhiyeessuu</string>
+    <string name="your_feedback">Yaada Kee</string>
+    <string name="suggestions">Gorsa</string>
+    <string name="send_feedback">Yaada Ergi</string>
+    <string name="feedback_sent">Yaadni kee ergameera. Galatoomaa!</string>
+    
+    <!-- Emergency Alerts -->
+    <string name="emergency_alert">Beeksisa Hatattamaa</string>
+    <string name="urgent_notification">Beeksisa Ariifachiisaa</string>
+    
+    <!-- Settings & More -->
+    <string name="settings">Qindaa\'ina</string>
+    <string name="language_settings">Afaan Filachuu</string>
+    <string name="notifications_settings">Qindaa\'ina Beeksisa</string>
+    <string name="about_app">Waa\'ee Appii</string>
+    <string name="help">Gargaarsa</string>
+    <string name="contact_admin">Bulchitoota Quunnamuu</string>
+    
+    <!-- Common -->
+    <string name="search">Barbaadi</string>
+    <string name="filter">Calaluu</string>
+    <string name="refresh">Haaromsi</string>
+    <string name="loading">Fe\'aa jira…</string>
+    <string name="no_data">Odeeffannoon hin jiru</string>
+    <string name="error_occurred">Dogoggorri uumameera</string>
+    <string name="offline_mode">Interneetii malee hojjechaa jirta</string>
+    <string name="sync_data">Odeeffannoo Walsimsiisuuf</string>
+</resources>

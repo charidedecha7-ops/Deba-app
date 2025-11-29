@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DebaLoko" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/gujii_green</item>
+        <item name="colorPrimaryVariant">@color/gujii_dark_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/gujii_orange</item>
+        <item name="colorSecondaryVariant">@color/gujii_dark_orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/gujii_green</item>
+    </style>
+</resources>

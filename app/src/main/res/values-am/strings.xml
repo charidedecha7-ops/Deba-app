@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ደባ ሎኮ</string>
+    
+    <!-- Navigation -->
+    <string name="news">ዜና</string>
+    <string name="directory">የማህበረሰብ ማውጫ</string>
+    <string name="services">የህዝብ አገልግሎቶች</string>
+    <string name="events">ክስተቶች</string>
+    <string name="more">ተጨማሪ</string>
+    
+    <!-- News & Announcements -->
+    <string name="news_title">የአካባቢ ዜና እና ማስታወቂያዎች</string>
+    <string name="latest_news">የቅርብ ጊዜ ዜና</string>
+    <string name="announcements">ማስታወቂያዎች</string>
+    <string name="woreda_updates">የወረዳ መረጃዎች</string>
+    
+    <!-- Community Directory -->
+    <string name="directory_title">የማህበረሰብ ማውጫ</string>
+    <string name="schools">ትምህርት ቤቶች</string>
+    <string name="health_centers">የጤና ጣቢያዎች</string>
+    <string name="government_offices">የመንግስት ቢሮዎች</string>
+    <string name="businesses">ንግዶች</string>
+    <string name="contact_info">የመገኛ መረጃ</string>
+    <string name="phone">ስልክ</string>
+    <string name="address">አድራሻ</string>
+    
+    <!-- Service Requests -->
+    <string name="service_request_title">የአገልግሎት ጥያቄ ያስገቡ</string>
+    <string name="request_type">የጥያቄ አይነት</string>
+    <string name="water_supply">የውሃ አቅርቦት</string>
+    <string name="road_damage">የመንገድ ጉዳት</string>
+    <string name="health_emergency">የጤና ድንገተኛ ጊዜ</string>
+    <string name="other_request">ሌላ</string>
+    <string name="description">መግለጫ</string>
+    <string name="location">ቦታ</string>
+    <string name="submit">ላክ</string>
+    <string name="request_submitted">ጥያቄዎ ተልኳል</string>
+    <string name="request_pending">በመጠባበቅ ላይ</string>
+    <string name="request_in_progress">በሂደት ላይ</string>
+    <string name="request_resolved">ተፈትቷል</string>
+    
+    <!-- Events Calendar -->
+    <string name="events_title">የክስተቶች ቀን መቁጠሪያ</string>
+    <string name="market_days">የገበያ ቀናት</string>
+    <string name="cultural_events">የባህል ክስተቶች</string>
+    <string name="community_meetings">የማህበረሰብ ስብሰባዎች</string>
+    <string name="educational_events">የትምህርት ክስተቶች</string>
+    <string name="event_date">የክስተት ቀን</string>
+    <string name="event_location">የክስተት ቦታ</string>
+    
+    <!-- Cultural & Educational Resources -->
+    <string name="cultural_resources">የባህል ሀብቶች</string>
+    <string name="educational_resources">የትምህርት ሀብቶች</string>
+    <string name="gujii_culture">የጉጂ ባህል</string>
+    <string name="local_traditions">የአካባቢ ባህሎች</string>
+    <string name="history">ታሪክ</string>
+    <string name="language">ቋንቋ</string>
+    
+    <!-- Feedback & Suggestions -->
+    <string name="feedback_title">አስተያየት እና ሀሳብ ያስገቡ</string>
+    <string name="your_feedback">የእርስዎ አስተያየት</string>
+    <string name="suggestions">ሀሳቦች</string>
+    <string name="send_feedback">አስተያየት ላክ</string>
+    <string name="feedback_sent">አስተያየትዎ ተልኳል። አመሰግናለሁ!</string>
+    
+    <!-- Emergency Alerts -->
+    <string name="emergency_alert">የአደጋ ጊዜ ማስጠንቀቂያ</string>
+    <string name="urgent_notification">አስቸኳይ ማሳወቂያ</string>
+    
+    <!-- Settings & More -->
+    <string name="settings">ቅንብሮች</string>
+    <string name="language_settings">ቋንቋ ምርጫ</string>
+    <string name="notifications_settings">የማሳወቂያ ቅንብሮች</string>
+    <string name="about_app">ስለ መተግበሪያው</string>
+    <string name="help">እገዛ</string>
+    <string name="contact_admin">አስተዳደርን ያነጋግሩ</string>
+    
+    <!-- Common -->
+    <string name="search">ፈልግ</string>
+    <string name="filter">አጣራ</string>
+    <string name="refresh">አድስ</string>
+    <string name="loading">በመጫን ላይ…</string>
+    <string name="no_data">መረጃ የለም</string>
+    <string name="error_occurred">ስህተት ተከስቷል</string>
+    <string name="offline_mode">ከመስመር ውጭ ነዎት</string>
+    <string name="sync_data">መረጃ አመሳስል</string>
+</resources>
